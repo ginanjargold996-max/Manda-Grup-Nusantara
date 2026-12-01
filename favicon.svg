@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Logo Manda Grup Nusantara">
+  <defs>
+    <clipPath id="emblemClip">
+      <circle cx="60" cy="60" r="54"/>
+    </clipPath>
+  </defs>
+  <circle cx="60" cy="60" r="56" fill="#FAF6EE"/>
+  <g clip-path="url(#emblemClip)">
+    <!-- Maroon upper wave -->
+    <path d="M4 4 C42 4, 96 4, 114 34 C96 20, 68 22, 48 38 C28 54, 14 56, 4 46 Z" fill="#6E1B1E"/>
+    <path d="M4 54 C22 64, 42 56, 62 40 C82 24, 102 26, 114 44 C98 36, 80 40, 62 56 C40 74, 18 76, 4 66 Z" fill="#6E1B1E"/>
+    <!-- Gold lower wave & spiral -->
+    <path d="M8 78 C30 88, 54 78, 74 60 C90 46, 108 52, 112 70 C115 86, 102 102, 84 100 C70 98, 64 86, 72 76 C78 68, 90 70, 90 80 C90 86, 83 89, 79 85 C82 91, 94 90, 97 80 C100 68, 88 58, 74 68 C54 84, 30 96, 8 88 Z" fill="#C59A45"/>
+    <path d="M16 96 C42 108, 76 108, 106 90 C92 110, 66 118, 38 112 C26 109, 19 103, 16 96 Z" fill="#C59A45"/>
+  </g>
+</svg>
